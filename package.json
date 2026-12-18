@@ -1,0 +1,9 @@
+{
+  "name": "netlify-server-entry-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node check.mjs", "experiment": "node experiment.mjs" },
+  "dependencies": { "@netlify/zip-it-and-ship-it": "16.8.0" }
+}
